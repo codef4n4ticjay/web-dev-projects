@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Budget Tracker</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="container">
+    <h1>Budget Tracker</h1>
+
+    <!-- Budget Input -->
+    <div class="budget-section">
+      <label for="budget">Set Monthly Budget:</label>
+      <input type="number" id="budget" placeholder="Enter budget">
+      <button id="setBudget">Set Budget</button>
+    </div>
+
+    <!-- Add Expense -->
+    <div class="expense-section">
+      <label for="expenseName">Expense Name:</label>
+      <input type="text" id="expenseName" placeholder="e.g. Groceries">
+
+      <label for="expenseAmount">Amount:</label>
+      <input type="number" id="expenseAmount" placeholder="e.g. 50">
+
+      <button id="addExpense">Add Expense</button>
+    </div>
+
+      <button id="resetBudget">Reset</button>
+
+    <!-- Display Section -->
+    <div class="display-section">
+      <p><strong>Total Budget:</strong> $<span id="totalBudget">0</span></p>
+      <p><strong>Total Spent:</strong> $<span id="totalExpenses">0</span></p>
+      <p><strong>Remaining:</strong> $<span id="remaining">0</span></p>
+    </div>
+
+    <!-- Chart -->
+    <canvas id="expenseChart" width="300" height="300"></canvas>
+  </div>
+<script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+<script src="script.js"></script>
+</body>
+</html>
+

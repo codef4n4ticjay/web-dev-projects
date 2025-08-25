@@ -1,0 +1,101 @@
+/* Reset some default browser styles */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: Arial, sans-serif;
+}
+
+body {
+  font-family: Arial, sans-serif;
+  background: linear-gradient(135deg, #43cea2, #185a9d);
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  min-height: 100vh;
+  margin: 0;
+}
+
+.container {
+  background: white;
+  padding: 2rem;
+  border-radius: 12px;
+  box-shadow: 0 6px 16px rgba(0,0,0,0.2);
+  width: 400px;
+  text-align: center;
+}
+
+h1 {
+  margin-bottom: 1rem;
+  color: #333;
+}
+
+.budget-section,
+.expense-section {
+  margin: 1.5rem 0;
+}
+
+label {
+  display: block;
+  margin: 0.5rem 0 0.3rem;
+  font-weight: bold;
+  color: #444;
+}
+
+input {
+  padding: 0.5rem;
+  width: 100%;
+  border: 1px solid #ccc;
+  border-radius: 8px;
+  margin-bottom: 0.8rem;
+}
+
+button {
+  padding: 0.6rem 1rem;
+  border: none;
+  background: #4CAF50;
+  color: white;
+  font-weight: bold;
+  border-radius: 8px;
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+button:hover {
+  background: #45a049;
+}
+
+.summary {
+  margin: 1rem 0;
+  padding: 1rem;
+  background: #f4f4f4;
+  border-radius: 8px;
+}
+
+ul {
+  list-style:none;
+  padding: 0;
+}
+
+ul li{
+  display: flex;
+  justify-content: space-between;
+  background: #eee;
+  margin: 0.3rem 0;
+  padding: 0.5rem;
+  border-radius: 6px;
+}
+
+.display-section {
+  margin-top: 1.5rem;
+  text-align: left;
+}
+
+.display-section p {
+  margin: 0.3rem 0;
+  font-size: 1rem;
+}
+
+canvas {
+  margin-top: 1.5rem;
+}
